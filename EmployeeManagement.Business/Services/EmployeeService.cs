@@ -3,8 +3,6 @@ namespace EmployeeManagement.Business.Services
 {
     public class EmployeeService
     {
-        
-
         // Initializes the service with a small in-memory employee collection.
         public static List<Employee> _employees = new List<Employee>
         {
