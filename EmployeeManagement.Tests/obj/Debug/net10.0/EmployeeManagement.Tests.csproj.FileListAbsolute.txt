@@ -93,3 +93,4 @@
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/obj/Debug/net10.0/EmployeeManagement.Tests.pdb
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/obj/Debug/net10.0/EmployeeManagement.Tests.genruntimeconfig.cache
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/obj/Debug/net10.0/ref/EmployeeManagement.Tests.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/obj/Debug/net10.0/EmployeeManagement.Tests.sourcelink.json

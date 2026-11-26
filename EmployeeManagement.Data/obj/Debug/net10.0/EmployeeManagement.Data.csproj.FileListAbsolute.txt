@@ -9,3 +9,4 @@
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Data/obj/Debug/net10.0/refint/EmployeeManagement.Data.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Data/obj/Debug/net10.0/EmployeeManagement.Data.pdb
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Data/obj/Debug/net10.0/ref/EmployeeManagement.Data.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Data/obj/Debug/net10.0/EmployeeManagement.Data.sourcelink.json
