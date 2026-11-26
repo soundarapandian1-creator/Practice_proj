@@ -1,15 +1,19 @@
-using EmployeeManagement.Business.Services; // Imports the business services namespace so EmployeeService is available for dependency injection.
+// ASP.NET Core entry point for the Employee Management API.
+// Configures dependency injection and maps controller endpoints.
 
-var builder = WebApplication.CreateBuilder(args); // Creates the ASP.NET Core application builder and loads command-line configuration and default services.
+using EmployeeManagement.Business.Services;
 
-builder.Services.AddControllers(); // Registers MVC controller support and API-controller conventions with the application's dependency injection container.
+var builder = WebApplication.CreateBuilder(args);
 
-// Registers EmployeeService with a scoped lifetime, creating one instance per HTTP request and sharing it within that request.
+//Add services to the container.
+builder.Services.AddControllers();
 builder.Services.AddScoped<EmployeeService>();
 
-var app = builder.Build(); // Builds the WebApplication instance from the configured services and middleware setup.
 
-app.MapControllers(); // Discovers controller routes and maps their action methods to HTTP endpoints.
+var app = builder.Build();
 
-app.Run(); // Starts the web server and begins listening for and processing incoming HTTP requests.
+
+app.MapControllers();
+
+app.Run();
 

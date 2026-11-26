@@ -33,3 +33,4 @@
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Microsoft.AspNetCore.OpenApi.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Microsoft.OpenApi.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/obj/Debug/net10.0/EmployeeManagement.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/obj/Debug/net10.0/EmployeeManagement.API.sourcelink.json
