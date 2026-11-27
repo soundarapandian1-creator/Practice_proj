@@ -1,4 +1,4 @@
-namespace EmployeeManagement.Business.Models
+namespace EmployeeManagement.Data.Models
 {
     public class Employee
     {

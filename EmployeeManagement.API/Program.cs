@@ -1,19 +1,22 @@
 // ASP.NET Core entry point for the Employee Management API.
 // Configures dependency injection and maps controller endpoints.
 
+using EmployeeManagement.Business.Interfaces;
 using EmployeeManagement.Business.Services;
+using EmployeeManagement.Data.Repositories;
+using EmployeeManagement.Data.Interfaces;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
 //Add services to the container.
 builder.Services.AddControllers();
-builder.Services.AddScoped<EmployeeService>();
-
+//builder.Services.AddScoped<EmployeeService>();
+builder.Services.AddScoped<IEmployeeRepository, EmployeeRepository>();
+builder.Services.AddScoped<IEmployeeService, EmployeeService>();
 
 var app = builder.Build();
-
 
 app.MapControllers();
 
 app.Run();
-

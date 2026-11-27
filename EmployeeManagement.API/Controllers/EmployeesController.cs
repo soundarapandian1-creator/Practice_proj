@@ -1,6 +1,7 @@
-using EmployeeManagement.Business.Models;
+using EmployeeManagement.Data.Models;
 using EmployeeManagement.Business.Services;
 using Microsoft.AspNetCore.Mvc;
+using EmployeeManagement.Business.Interfaces;
 
 namespace EmployeeManagement.API.Controllers
 {
@@ -8,10 +9,11 @@ namespace EmployeeManagement.API.Controllers
     [Route("api/[controller]")]
     public class EmployeesController : ControllerBase
     {
-        private readonly EmployeeService _employeeService;
+        private readonly IEmployeeService _employeeService;
+       
 
         // Initializes the controller with the employee service used by all action methods.
-        public EmployeesController(EmployeeService employeeService)
+        public EmployeesController(IEmployeeService employeeService)
         {
             _employeeService = employeeService;
         }

@@ -7,14 +7,30 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "EmployeeManagement.Business/1.0.0": {
+        "dependencies": {
+          "EmployeeManagement.Data": "1.0.0"
+        },
         "runtime": {
           "EmployeeManagement.Business.dll": {}
+        }
+      },
+      "EmployeeManagement.Data/1.0.0": {
+        "runtime": {
+          "EmployeeManagement.Data.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "EmployeeManagement.Business/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EmployeeManagement.Data/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
