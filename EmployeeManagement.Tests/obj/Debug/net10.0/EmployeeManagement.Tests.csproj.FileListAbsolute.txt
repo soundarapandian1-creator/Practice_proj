@@ -94,3 +94,9 @@
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/obj/Debug/net10.0/EmployeeManagement.Tests.genruntimeconfig.cache
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/obj/Debug/net10.0/ref/EmployeeManagement.Tests.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/obj/Debug/net10.0/EmployeeManagement.Tests.sourcelink.json
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/.msCoverageSourceRootsMapping_EmployeeManagement.Tests
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/CoverletSourceRootsMapping_EmployeeManagement.Tests
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/EmployeeManagement.Business.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/EmployeeManagement.Data.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/EmployeeManagement.Business.pdb
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/EmployeeManagement.Data.pdb
