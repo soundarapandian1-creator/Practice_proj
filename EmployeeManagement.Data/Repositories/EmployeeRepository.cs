@@ -6,29 +6,38 @@ namespace EmployeeManagement.Data.Repositories
 public class EmployeeRepository : EmployeeManagement.Data.Interfaces.IEmployeeRepository
     {
         // Initializes the service with a small in-memory employee collection.
-        public static List<Employee> _employees = new List<Employee>
+        //public static List<Employee> _employees = new List<Employee>
+        //{
+        //    new Employee { Id = 1, Name = "Alice", Department = "HR", salary = 50000 },
+        //    new Employee { Id = 2, Name = "Bob", Department = "IT", salary = 60000 },
+        //    new Employee { Id = 3, Name = "Charlie", Department = "Finance", salary = 55000 }
+        //};
+
+        private readonly EmployeeManagement.Data.Context.EmployeeDbContext _context;
+
+        public EmployeeRepository(EmployeeManagement.Data.Context.EmployeeDbContext context)
         {
-            new Employee { Id = 1, Name = "Alice", Department = "HR", salary = 50000 },
-            new Employee { Id = 2, Name = "Bob", Department = "IT", salary = 60000 },
-            new Employee { Id = 3, Name = "Charlie", Department = "Finance", salary = 55000 }
-        };
+            // Initialize the in-memory employee collection from the database context.
+            _context = context;
+        }
 
         // Retrieves all employees.
         public List<Employee> GetAllEmployees()
         {
-            return _employees;
+            return _context.Employees.ToList();
         }
 
         // Finds an employee by identifier.
         public Employee? GetEmployeeById(int id)
         {
-            return _employees.FirstOrDefault(e => e.Id == id);
+            return _context.Employees.FirstOrDefault(e => e.Id == id);
         }
 
         // Adds a new employee to the collection.
         public void AddEmployee(Employee employee)
         {
-            _employees.Add(employee);
+            _context.Employees.Add(employee);
+            _context.SaveChanges();
         }
 
         // Updates an existing employee's information.
@@ -49,7 +58,7 @@ public class EmployeeRepository : EmployeeManagement.Data.Interfaces.IEmployeeRe
             var employeeToRemove = GetEmployeeById(id);
             if (employeeToRemove != null)
             {
-                _employees.Remove(employeeToRemove);
+                _context.Employees.Remove(employeeToRemove);
             }
         }
     }
