@@ -34,7 +34,7 @@ namespace EmployeeManagement.API.Controllers
             var employee = _employeeService.GetEmployeeById(id);
             if (employee == null)
             {
-                return NotFound();
+                throw new KeyNotFoundException($"Employee {id} not found");
             }
             return Ok(employee);
         }

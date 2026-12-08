@@ -208,3 +208,6 @@
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/runtimes/win-x64/native/e_sqlite3.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Windows.Extensions.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll

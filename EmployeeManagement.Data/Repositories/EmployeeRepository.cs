@@ -30,7 +30,13 @@ public class EmployeeRepository : EmployeeManagement.Data.Interfaces.IEmployeeRe
         // Finds an employee by identifier.
         public Employee? GetEmployeeById(int id)
         {
-            return _context.Employees.FirstOrDefault(e => e.Id == id);
+            var employee = _context.Employees.FirstOrDefault(e => e.Id == id);
+            if (employee == null)
+            {
+                // Handle the case where the employee does not exist.
+                throw new ArgumentException($"Employee with ID {id} does not exist.");
+            }
+            return employee;
         }
 
         // Adds a new employee to the collection.
