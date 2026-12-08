@@ -1,5 +1,6 @@
 using EmployeeManagement.Data.Models;
 using EmployeeManagement.Data.Interfaces;
+using Microsoft.Extensions.Logging;
 
 
 namespace EmployeeManagement.Business.Services
@@ -8,9 +9,12 @@ namespace EmployeeManagement.Business.Services
     {
         // Initializes the service with a small in-memory employee collection.
         private readonly IEmployeeRepository _employeeRepository;
-        public EmployeeService(IEmployeeRepository employeeRepository)
+        private readonly ILogger<EmployeeService> _logger;
+
+        public EmployeeService(IEmployeeRepository employeeRepository, ILogger<EmployeeService> logger)
         {
             _employeeRepository = employeeRepository;
+            _logger = logger;
         }
 
         // Returns all employees currently stored by the service.

@@ -49,7 +49,18 @@ public class EmployeeRepository : EmployeeManagement.Data.Interfaces.IEmployeeRe
                 existingEmployee.Name = employee.Name;
                 existingEmployee.Department = employee.Department;
                 existingEmployee.salary = employee.salary;
+
+                // Update the employee in the database context and save changes.
+                _context.Employees.Update(existingEmployee);
+                _context.SaveChanges();
             }
+
+            else
+            {
+                // Handle the case where the employee does not exist.
+                throw new ArgumentException($"Employee with ID {employee.Id} does not exist.");
+            }
+
         }
 
         // Deletes an employee by identifier.
@@ -60,6 +71,7 @@ public class EmployeeRepository : EmployeeManagement.Data.Interfaces.IEmployeeRe
             {
                 _context.Employees.Remove(employeeToRemove);
             }
+            _context.SaveChanges();
         }
     }
 }
