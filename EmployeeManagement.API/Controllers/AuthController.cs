@@ -10,7 +10,7 @@ using Microsoft.AspNetCore.Authorization;
 
 namespace EmployeeManagement.API.Controllers
 {
-    [Authorize]
+    [AllowAnonymous]
     [ApiController]
     [Route("api/[controller]")]
     public class AuthController : ControllerBase
@@ -25,6 +25,7 @@ namespace EmployeeManagement.API.Controllers
         }
 
         [HttpPost("login")]
+        [AllowAnonymous]
         public IActionResult Login([FromBody] LoginDto loginDto)
         {
             var token = _authService.Authenticate(loginDto.Username, loginDto.Password);
@@ -35,7 +36,8 @@ namespace EmployeeManagement.API.Controllers
 
             var claims = new[]
             {
-                new Claim(ClaimTypes.Name, loginDto.Username)
+                new Claim(ClaimTypes.Name, token.Username ?? string.Empty),
+                new Claim(ClaimTypes.Role, token.Role ?? string.Empty) // You can add roles or other claims as needed
             };
 
             var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_configuration["Jwt:Key"]!)); 
@@ -47,7 +49,7 @@ namespace EmployeeManagement.API.Controllers
                 expires: DateTime.Now.AddMinutes(30),
                 signingCredentials: creds);
 
-            return Ok(new { token });
+            return Ok(new { token = new JwtSecurityTokenHandler().WriteToken(jwtToken) });
         }
     }
 }

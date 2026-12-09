@@ -1,18 +1,29 @@
+using EmployeeManagement.Business.DTOs;
 using EmployeeManagement.Business.Interfaces;
 
 namespace EmployeeManagement.Business.Services
 {
     public class AuthService : IAuthService
     {
-        public string? Authenticate(string username, string password)
+        public AuthResultDto? Authenticate(string username, string password)
         {
             // Implementation for authentication logic
-            if (username == "admin" && password == "password")
+            if (password != "password")
             {
-                // In a real application, you would generate a JWT or similar token here.
-                return "Valid User";
+                return null;
             }
-            return null;
+
+            var role = username.ToLower() switch
+            {
+                "admin" => "Admin",
+                _ => "User"
+            };
+
+            return new AuthResultDto
+            {
+                Username = username,
+                Role = role
+            };
         }
     }
 }

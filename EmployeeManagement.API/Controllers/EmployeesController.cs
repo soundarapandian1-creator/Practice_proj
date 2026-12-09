@@ -3,9 +3,11 @@ using EmployeeManagement.Business.Services;
 using Microsoft.AspNetCore.Mvc;
 using EmployeeManagement.Business.Interfaces;
 using EmployeeManagement.Business.DTOs;
+using Microsoft.AspNetCore.Authorization;
 
 namespace EmployeeManagement.API.Controllers
 {
+    [Authorize]
     [ApiController]
     [Route("api/[controller]")]
     public class EmployeesController : ControllerBase
@@ -26,7 +28,7 @@ namespace EmployeeManagement.API.Controllers
             var employees = _employeeService.GetAllEmployees();
             return Ok(employees);
         }
-
+        
         [HttpGet("{id}")]
         // Finds an employee by identifier and returns it or a 404 response.
         public ActionResult<Employee> GetEmployeeById(int id)
@@ -71,6 +73,7 @@ namespace EmployeeManagement.API.Controllers
             return NoContent();
         }
 
+        [Authorize(Roles = "Admin")]
         [HttpDelete("{id}")]
         // Deletes the employee with the specified identifier and returns no content.
         public ActionResult DeleteEmployee(int id)
