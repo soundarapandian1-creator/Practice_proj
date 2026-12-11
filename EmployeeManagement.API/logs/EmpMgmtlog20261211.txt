@@ -1,0 +1,44 @@
+2026-12-11 16:31:51.555 +05:30 [INF] User profile is available. Using '/Users/thanvi/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-12-11 16:31:51.597 +05:30 [INF] Now listening on: http://localhost:5091
+2026-12-11 16:31:51.598 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 16:31:51.598 +05:30 [INF] Hosting environment: Development
+2026-12-11 16:31:51.598 +05:30 [INF] Content root path: /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API
+2026-12-11 16:38:23.682 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5091/swagger/v1/swagger.json - null null
+2026-12-11 16:38:23.728 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5091/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 47.6973ms
+2026-12-11 16:38:32.062 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5091/api/Auth/login - application/json 50
+2026-12-11 16:38:32.091 +05:30 [INF] Executing endpoint 'EmployeeManagement.API.Controllers.AuthController.Login (EmployeeManagement.API)'
+2026-12-11 16:38:32.098 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(EmployeeManagement.Business.DTOs.LoginDto) on controller EmployeeManagement.API.Controllers.AuthController (EmployeeManagement.API).
+2026-12-11 16:38:32.114 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-11 16:38:32.118 +05:30 [INF] Executed action EmployeeManagement.API.Controllers.AuthController.Login (EmployeeManagement.API) in 18.6971ms
+2026-12-11 16:38:32.118 +05:30 [INF] Executed endpoint 'EmployeeManagement.API.Controllers.AuthController.Login (EmployeeManagement.API)'
+2026-12-11 16:38:32.118 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5091/api/Auth/login - 401 null application/json; charset=utf-8 57.0087ms
+2026-12-11 16:38:57.661 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5091/api/Employees - null null
+2026-12-11 16:38:57.713 +05:30 [INF] Executing endpoint 'EmployeeManagement.API.Controllers.EmployeesController.GetAllEmployees (EmployeeManagement.API)'
+2026-12-11 16:38:57.714 +05:30 [INF] Route matched with {action = "GetAllEmployees", controller = "Employees"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EmployeeManagement.Business.DTOs.EmployeeDto]] GetAllEmployees() on controller EmployeeManagement.API.Controllers.EmployeesController (EmployeeManagement.API).
+2026-12-11 16:38:57.771 +05:30 [INF] Retrieving all employees from the repository.
+2026-12-11 16:38:57.942 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "e"."Id", "e"."Department", "e"."Name", "e"."salary"
+FROM "Employees" AS "e"
+2026-12-11 16:38:57.957 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[EmployeeManagement.Business.DTOs.EmployeeDto, EmployeeManagement.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-11 16:38:57.959 +05:30 [INF] Executed action EmployeeManagement.API.Controllers.EmployeesController.GetAllEmployees (EmployeeManagement.API) in 245.2567ms
+2026-12-11 16:38:57.959 +05:30 [INF] Executed endpoint 'EmployeeManagement.API.Controllers.EmployeesController.GetAllEmployees (EmployeeManagement.API)'
+2026-12-11 16:38:57.961 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5091/api/Employees - 200 null application/json; charset=utf-8 300.1224ms
+2026-12-11 16:39:04.919 +05:30 [INF] Application is shutting down...
+2026-12-11 16:40:32.683 +05:30 [INF] User profile is available. Using '/Users/thanvi/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-12-11 16:40:32.721 +05:30 [INF] Now listening on: http://localhost:5091
+2026-12-11 16:40:32.722 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 16:40:32.722 +05:30 [INF] Hosting environment: Development
+2026-12-11 16:40:32.722 +05:30 [INF] Content root path: /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API
+2026-12-11 16:40:36.630 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5091/api/Employees - null null
+2026-12-11 16:40:36.684 +05:30 [INF] Executing endpoint 'EmployeeManagement.API.Controllers.EmployeesController.GetAllEmployees (EmployeeManagement.API)'
+2026-12-11 16:40:36.686 +05:30 [INF] Route matched with {action = "GetAllEmployees", controller = "Employees"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EmployeeManagement.Business.DTOs.EmployeeDto]] GetAllEmployees() on controller EmployeeManagement.API.Controllers.EmployeesController (EmployeeManagement.API).
+2026-12-11 16:40:36.734 +05:30 [INF] Retrieving all employees from the repository.
+2026-12-11 16:40:36.902 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "e"."Id", "e"."Department", "e"."Name", "e"."salary"
+FROM "Employees" AS "e"
+2026-12-11 16:40:36.931 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[EmployeeManagement.Business.DTOs.EmployeeDto, EmployeeManagement.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-11 16:40:36.944 +05:30 [INF] Executed action EmployeeManagement.API.Controllers.EmployeesController.GetAllEmployees (EmployeeManagement.API) in 257.0285ms
+2026-12-11 16:40:36.944 +05:30 [INF] Executed endpoint 'EmployeeManagement.API.Controllers.EmployeesController.GetAllEmployees (EmployeeManagement.API)'
+2026-12-11 16:40:36.945 +05:30 [INF] HTTP GET /api/Employees responded 200 in 303.1321 ms
+2026-12-11 16:40:36.947 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5091/api/Employees - 200 null application/json; charset=utf-8 318.7827ms
+2026-12-11 16:40:44.523 +05:30 [INF] Application is shutting down...

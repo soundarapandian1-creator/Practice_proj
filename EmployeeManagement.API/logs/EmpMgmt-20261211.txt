@@ -1,0 +1,7 @@
+2026-12-11 16:54:51.121 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 28.7723 ms
+2026-12-11 16:54:51.224 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 33.6449 ms
+2026-12-11 16:55:00.652 +05:30 [INF] HTTP POST /api/Auth/login responded 401 in 45.8691 ms
+2026-12-11 16:55:13.987 +05:30 [INF] HTTP GET /api/Employees responded 401 in 39.1923 ms
+2026-12-11 16:55:42.366 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 10.6414 ms
+2026-12-11 16:56:20.456 +05:30 [INF] Retrieving all employees from the repository.
+2026-12-11 16:56:20.642 +05:30 [INF] HTTP GET /api/Employees responded 200 in 271.7490 ms

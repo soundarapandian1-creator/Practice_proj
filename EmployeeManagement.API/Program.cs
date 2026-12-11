@@ -12,13 +12,22 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
 using Microsoft.AspNetCore.Authorization;
+using EmployeeManagement.API.Mapping;
+using Serilog;
 
+ 
 
+// Create the web application builder.
 var builder = WebApplication.CreateBuilder(args);
+builder.Host.UseSerilog(
+    (context, services, configuration) => configuration.ReadFrom.Configuration(builder.Configuration)
+); // Use Serilog for logging
 
 //Add services to the container.
 builder.Services.AddControllers();
 //builder.Services.AddScoped<EmployeeService>();
+
+builder.Services.AddAutoMapper(typeof(EmployeeProfile).Assembly);
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
@@ -82,6 +91,8 @@ builder.Services.AddAuthentication(options =>
 builder.Services.AddAuthorization();
 
 var app = builder.Build();
+
+app.UseSerilogRequestLogging(); // Enable Serilog request logging
 
 // Configure the HTTP request pipeline.
 app.UseSwagger();

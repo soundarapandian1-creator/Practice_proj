@@ -219,3 +219,14 @@
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/AutoMapper.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Serilog.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Serilog.AspNetCore.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Serilog.Extensions.Hosting.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Serilog.Extensions.Logging.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Serilog.Formatting.Compact.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Serilog.Settings.Configuration.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Serilog.Sinks.Console.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Serilog.Sinks.Debug.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/bin/Debug/net10.0/Serilog.Sinks.File.dll
