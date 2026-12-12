@@ -1,0 +1,43 @@
+2026-12-12 19:33:42.612 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 40.6163 ms
+2026-12-12 19:34:13.025 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 55.0542 ms
+2026-12-12 19:34:55.322 +05:30 [INF] Retrieving all employees from the repository.
+2026-12-12 19:34:55.524 +05:30 [INF] HTTP GET /api/Employees responded 200 in 300.6982 ms
+2026-12-12 19:35:05.758 +05:30 [INF] HTTP GET /api/Employees/2 responded 401 in 14.2758 ms
+2026-12-12 19:36:34.149 +05:30 [INF] HTTP GET /api/Employees/4 responded 401 in 3.8511 ms
+2026-12-12 19:36:44.930 +05:30 [INF] HTTP GET /api/Employees responded 401 in 0.9959 ms
+2026-12-12 19:37:17.079 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 1.9825 ms
+2026-12-12 19:37:20.300 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 1.1575 ms
+2026-12-12 19:37:21.264 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 0.5845 ms
+2026-12-12 19:37:50.726 +05:30 [INF] HTTP GET /api/Employees responded 401 in 2.2844 ms
+2026-12-12 19:37:50.727 +05:30 [INF] HTTP GET /api/Employees/2 responded 401 in 0.4770 ms
+2026-12-12 19:38:11.409 +05:30 [INF] HTTP GET /api/Employees responded 401 in 1.1145 ms
+2026-12-12 19:38:11.411 +05:30 [INF] HTTP GET /api/Employees/2 responded 401 in 0.3578 ms
+2026-12-12 19:39:42.295 +05:30 [INF] HTTP GET /api/Employees responded 401 in 0.4120 ms
+2026-12-12 19:40:41.299 +05:30 [INF] HTTP GET /api/Employees/1 responded 401 in 0.2463 ms
+2026-12-12 19:41:36.870 +05:30 [INF] HTTP GET /api/Employees responded 401 in 1.1071 ms
+2026-12-12 19:41:36.872 +05:30 [INF] HTTP GET /api/Employees/2 responded 401 in 0.5846 ms
+2026-12-12 19:41:40.448 +05:30 [INF] Retrieving employee with ID 2 from the repository.
+2026-12-12 19:41:40.507 +05:30 [ERR] An unhandled exception occurred.
+System.ArgumentException: Employee with ID 2 does not exist.
+   at EmployeeManagement.Data.Repositories.EmployeeRepository.GetEmployeeById(Int32 id) in /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Data/Repositories/EmployeeRepository.cs:line 37
+   at EmployeeManagement.Business.Services.EmployeeService.GetEmployeeById(Int32 id) in /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Business/Services/EmployeeService.cs:line 31
+   at EmployeeManagement.API.Controllers.EmployeesController.GetEmployeeById(Int32 id) in /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/Controllers/EmployeesController.cs:line 39
+   at lambda_method39(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at EmployeeManagement.API.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/Middleware/ExceptionMiddleware.cs:line 22
+2026-12-12 19:41:40.511 +05:30 [ERR] HTTP GET /api/Employees/2 responded 500 in 70.5061 ms
+2026-12-12 19:41:59.018 +05:30 [INF] Retrieving employee with ID 3 from the repository.
+2026-12-12 19:41:59.060 +05:30 [INF] HTTP GET /api/Employees/3 responded 200 in 48.8667 ms
