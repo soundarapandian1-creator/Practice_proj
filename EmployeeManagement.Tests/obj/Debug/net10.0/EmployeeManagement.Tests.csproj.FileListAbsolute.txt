@@ -187,3 +187,8 @@
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/runtimes/win-arm64/native/e_sqlite3.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/runtimes/win-x64/native/e_sqlite3.dll
 /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/Castle.Core.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/Moq.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/System.Diagnostics.EventLog.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Diagnostics.EventLog.Messages.dll
+/Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Tests/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Diagnostics.EventLog.dll
