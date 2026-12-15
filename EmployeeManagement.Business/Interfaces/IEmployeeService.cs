@@ -3,10 +3,10 @@ namespace EmployeeManagement.Business.Interfaces
 {
     public interface IEmployeeService
     {
-        List<Employee> GetAllEmployees();
-        Employee? GetEmployeeById(int id);
-        void AddEmployee(Employee employee);
-        void UpdateEmployee(Employee employee);
-        void DeleteEmployee(int id);
+        Task<List<Employee>> GetAllEmployeesAsync();
+        Task<Employee?> GetEmployeeByIdAsync(int id);
+        Task AddEmployeeAsync(Employee employee);
+        Task UpdateEmployeeAsync(Employee employee);
+        Task DeleteEmployeeAsync(int id);
     }
 }

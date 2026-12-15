@@ -1,0 +1,48 @@
+2026-12-15 15:44:12.051 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 17.5589 ms
+2026-12-15 15:44:12.148 +05:30 [INF] HTTP GET /apple-touch-icon-precomposed.png responded 404 in 15.3220 ms
+2026-12-15 15:44:12.150 +05:30 [INF] HTTP GET /apple-touch-icon.png responded 404 in 0.4752 ms
+2026-12-15 15:44:12.151 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 0.3560 ms
+2026-12-15 15:44:12.186 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 43.0441 ms
+2026-12-15 15:44:25.863 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 45.7968 ms
+2026-12-15 15:45:01.657 +05:30 [INF] Retrieving employee with ID 2 from the repository.
+2026-12-15 15:45:01.872 +05:30 [ERR] An unhandled exception occurred.
+System.ArgumentException: Employee with ID 2 does not exist.
+   at EmployeeManagement.Data.Repositories.EmployeeRepository.GetEmployeeByIdAsync(Int32 id) in /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Data/Repositories/EmployeeRepository.cs:line 39
+   at EmployeeManagement.Business.Services.EmployeeService.GetEmployeeByIdAsync(Int32 id) in /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.Business/Services/EmployeeService.cs:line 31
+   at EmployeeManagement.API.Controllers.EmployeesController.GetEmployeeById(Int32 id) in /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/Controllers/EmployeesController.cs:line 39
+   at lambda_method7(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at EmployeeManagement.API.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in /Users/thanvi/Documents/Projects/EmployeeManagement/EmployeeManagement.API/Middleware/ExceptionMiddleware.cs:line 22
+2026-12-15 15:45:01.877 +05:30 [ERR] HTTP GET /api/Employees/2 responded 500 in 323.1863 ms
+2026-12-15 15:45:17.161 +05:30 [INF] HTTP GET /api/Employees/3 responded 401 in 12.2287 ms
+2026-12-15 15:45:33.487 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 2.8109 ms
+2026-12-15 15:46:16.751 +05:30 [INF] Retrieving employee with ID 4 from the repository.
+2026-12-15 15:46:16.792 +05:30 [INF] HTTP GET /api/Employees/4 responded 200 in 44.7794 ms
+2026-12-15 16:08:52.996 +05:30 [INF] Retrieving all employees from the repository.
+2026-12-15 16:08:53.201 +05:30 [INF] HTTP GET /api/Employees/ responded 200 in 287.5569 ms
+2026-12-15 16:09:07.887 +05:30 [INF] Retrieving employee with ID 5 from the repository.
+2026-12-15 16:09:07.939 +05:30 [INF] HTTP GET /api/Employees/5 responded 200 in 73.9874 ms
+2026-12-15 16:15:34.502 +05:30 [INF] Retrieving employee with ID 5 from the repository.
+2026-12-15 16:15:34.733 +05:30 [INF] HTTP GET /api/Employees/5 responded 200 in 325.6399 ms
+2026-12-15 16:43:17.205 +05:30 [INF] HTTP GET /api/Employees/5 responded 401 in 47.6389 ms
+2026-12-15 16:43:34.233 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 32.2426 ms
+2026-12-15 16:44:07.492 +05:30 [INF] Retrieving employee with ID 4 from the repository.
+2026-12-15 16:44:07.705 +05:30 [INF] HTTP GET /api/Employees/4 responded 200 in 302.9789 ms
+2026-12-15 16:48:04.394 +05:30 [INF] HTTP POST /api/Employees responded 400 in 31.0107 ms
+2026-12-15 16:48:46.955 +05:30 [INF] HTTP POST /api/Employees responded 400 in 7.5187 ms
+2026-12-15 16:49:36.398 +05:30 [INF] HTTP POST /api/Employees responded 400 in 2.7770 ms
+2026-12-15 16:53:20.188 +05:30 [INF] Adding new employee with ID 0 to the repository.
+2026-12-15 16:53:20.253 +05:30 [INF] HTTP POST /api/Employees responded 201 in 76.2451 ms
+2026-12-15 16:54:54.121 +05:30 [INF] Retrieving all employees from the repository.
+2026-12-15 16:54:54.164 +05:30 [INF] HTTP GET /api/Employees/ responded 200 in 52.7813 ms

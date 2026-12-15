@@ -1,5 +1,7 @@
 using EmployeeManagement.Data.Models;
 using EmployeeManagement.Data.Interfaces;
+using Microsoft.EntityFrameworkCore;
+
 namespace EmployeeManagement.Data.Repositories
 {
     // Implements the IEmployeeRepository interface to manage employee data.
@@ -22,15 +24,15 @@ public class EmployeeRepository : EmployeeManagement.Data.Interfaces.IEmployeeRe
         }
 
         // Retrieves all employees.
-        public List<Employee> GetAllEmployees()
+        public async Task<List<Employee>> GetAllEmployeesAsync()
         {
-            return _context.Employees.ToList();
+            return await _context.Employees.ToListAsync();
         }
 
         // Finds an employee by identifier.
-        public Employee? GetEmployeeById(int id)
+        public async Task<Employee?> GetEmployeeByIdAsync(int id)
         {
-            var employee = _context.Employees.FirstOrDefault(e => e.Id == id);
+            var employee = await _context.Employees.FirstOrDefaultAsync(e => e.Id == id);
             if (employee == null)
             {
                 // Handle the case where the employee does not exist.
@@ -40,16 +42,16 @@ public class EmployeeRepository : EmployeeManagement.Data.Interfaces.IEmployeeRe
         }
 
         // Adds a new employee to the collection.
-        public void AddEmployee(Employee employee)
+        public async Task AddEmployeeAsync(Employee employee)
         {
             _context.Employees.Add(employee);
-            _context.SaveChanges();
+            await _context.SaveChangesAsync();
         }
 
         // Updates an existing employee's information.
-        public void UpdateEmployee(Employee employee)
+        public async Task UpdateEmployeeAsync(Employee employee)
         {
-            var existingEmployee = GetEmployeeById(employee.Id);
+            var existingEmployee = await GetEmployeeByIdAsync(employee.Id);
             if (existingEmployee != null)
             {
                 existingEmployee.Name = employee.Name;
@@ -58,7 +60,7 @@ public class EmployeeRepository : EmployeeManagement.Data.Interfaces.IEmployeeRe
 
                 // Update the employee in the database context and save changes.
                 _context.Employees.Update(existingEmployee);
-                _context.SaveChanges();
+                await _context.SaveChangesAsync();
             }
 
             else
@@ -70,14 +72,14 @@ public class EmployeeRepository : EmployeeManagement.Data.Interfaces.IEmployeeRe
         }
 
         // Deletes an employee by identifier.
-        public void DeleteEmployee(int id)
+        public async Task DeleteEmployeeAsync(int id)
         {
-            var employeeToRemove = GetEmployeeById(id);
+            var employeeToRemove = await GetEmployeeByIdAsync(id);
             if (employeeToRemove != null)
             {
                 _context.Employees.Remove(employeeToRemove);
             }
-            _context.SaveChanges();
+            await _context.SaveChangesAsync();
         }
     }
 }

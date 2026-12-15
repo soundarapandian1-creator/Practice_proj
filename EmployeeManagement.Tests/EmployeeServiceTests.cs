@@ -48,14 +48,14 @@ public class EmployeeServiceTests
 
     //Test2 for GetEmployeeById method 
     [Fact]
-    public void GetEmployeeById_ReturnsEmployee_WhenEmployeeExists()
+    public async Task GetEmployeeById_ReturnsEmployee_WhenEmployeeExists()
     {
         // Arrange
         var employee = new Employee { Id = 1, Name = "John Doe", Department = "HR", salary = 50000 };
-        _mockRepository.Setup(repo => repo.GetEmployeeById(1)).Returns(employee);
+        _mockRepository.Setup(repo => repo.GetEmployeeByIdAsync(1)).ReturnsAsync(employee);
 
         // Act
-        var result = _service.GetEmployeeById(1);
+        var result = await _service.GetEmployeeByIdAsync(1);
 
         // Assert
         Assert.NotNull(result);
@@ -64,7 +64,7 @@ public class EmployeeServiceTests
         Assert.Equal(employee.Department, result.Department);
         Assert.Equal(employee.salary, result.salary);
 
-        _mockRepository.Verify(repo => repo.GetEmployeeById(1), Times.Once);
+        _mockRepository.Verify(repo => repo.GetEmployeeByIdAsync(1), Times.Once);
     }
 
     //Test3 for GetEmployeeById method when employee does not exist
@@ -72,10 +72,10 @@ public class EmployeeServiceTests
     public void GetEmployeeById_ThrowsKeyNotFoundException_WhenEmployeeDoesNotExist()
     {
         // Arrange
-        _mockRepository.Setup(repo => repo.GetEmployeeById(1)).Returns((Employee?)null);
+        _mockRepository.Setup(repo => repo.GetEmployeeByIdAsync(1)).ReturnsAsync((Employee?)null);
 
         // Act
-            var result = _service.GetEmployeeById(999);
+            var result = _service.GetEmployeeByIdAsync(999);
 
         // Assert
         Assert.Null(result);
@@ -121,7 +121,7 @@ public class EmployeeServiceTests
 
         // Assert
         _mockRepository.Verify(
-            r => r.UpdateEmployee(employee),
+            r => r.UpdateEmployeeAsync(employee),
             Times.Once);
     }
 
@@ -137,7 +137,7 @@ public class EmployeeServiceTests
 
         // Assert
         _mockRepository.Verify(
-            r => r.DeleteEmployee(employeeId),
+            r => r.DeleteEmployeeAsync(employeeId),
             Times.Once);
     }
     // TEST 7: Exception handling for GetAllEmployees

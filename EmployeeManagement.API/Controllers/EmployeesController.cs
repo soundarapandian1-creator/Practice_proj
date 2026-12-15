@@ -25,18 +25,18 @@ namespace EmployeeManagement.API.Controllers
 
         [HttpGet]
         // Retrieves and returns every employee.
-        public ActionResult<List<EmployeeDto>> GetAllEmployees()
+        public async Task<ActionResult<List<EmployeeDto>>> GetAllEmployees()
         {
-            var employees = _employeeService.GetAllEmployees();
+            var employees = await _employeeService.GetAllEmployeesAsync();
             var employeeDtos = employees.Select(e => _mapper.Map<EmployeeDto>(e)).ToList();
             return Ok(employeeDtos);
         }
         
         [HttpGet("{id}")]
         // Finds an employee by identifier and returns it or a 404 response.
-        public ActionResult<EmployeeDto> GetEmployeeById(int id)
+        public async Task<ActionResult<EmployeeDto>> GetEmployeeById(int id)
         {
-            var employee = _employeeService.GetEmployeeById(id);
+            var employee = await _employeeService.GetEmployeeByIdAsync(id);
             if (employee == null)
             {
                 throw new KeyNotFoundException($"Employee {id} not found");
@@ -46,7 +46,7 @@ namespace EmployeeManagement.API.Controllers
 
         [HttpPost]
         // Adds a new employee and returns its created location and representation.
-        public ActionResult AddEmployee(CreateEmployeeDto dto)
+        public async Task<ActionResult<EmployeeDto>> AddEmployee(CreateEmployeeDto dto)
         {
             //_employeeService.AddEmployee(employee);
             //return CreatedAtAction(nameof(GetEmployeeById), new { id = employee.Id }, employee);
@@ -59,13 +59,13 @@ namespace EmployeeManagement.API.Controllers
             //     salary = dto.Salary
             // };  
             
-            _employeeService.AddEmployee(employee);
+            await _employeeService.AddEmployeeAsync(employee);
             return CreatedAtAction(nameof(GetEmployeeById), new { id = employee.Id }, employee);
         }
 
         [HttpPut]
         // Updates an existing employee and returns a no-content response.
-        public ActionResult UpdateEmployee(UpdateEmployeeDto dto)
+        public async Task<ActionResult> UpdateEmployee(UpdateEmployeeDto dto)
         {
             var employee = _mapper.Map<Employee>(dto);
             // var employee = new Employee
@@ -75,16 +75,16 @@ namespace EmployeeManagement.API.Controllers
             //     Department = dto.Department,
             //     salary = dto.Salary
             //};
-            _employeeService.UpdateEmployee(employee);
+            await _employeeService.UpdateEmployeeAsync(employee);
             return NoContent();
         }
 
         [Authorize(Roles = "Admin")]
         [HttpDelete("{id}")]
         // Deletes the employee with the specified identifier and returns no content.
-        public ActionResult DeleteEmployee(int id)
+        public async Task<ActionResult> DeleteEmployee(int id)
         {
-            _employeeService.DeleteEmployee(id);
+            await _employeeService.DeleteEmployeeAsync(id);
             return NoContent();
         }
     }
